@@ -5,12 +5,6 @@
 
 
 <p align="center">
-  <a href="https://github.com/m0stafa13">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=666&text=Hello!%20I'm%20m0stafa" alt="Hello! I&#39;m m0stafa" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=600&height=44&lines=Computer%20science%20student%20%40%20AASTMT;Full-Stack%20web%20developer;React%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js;Turning%20ideas%20into%20real-world%20products;Always%20learning%2C%20always%20building" alt="Typing headlines" />
 </p>
 
@@ -25,9 +19,6 @@
 
 ### 🚀 About Me
 
-<p align="center">
-  <img src="./profile-card.svg" width="640" alt="Developer card" />
-</p>
 
 🔭 &nbsp;I'm currently working on **Pursuing my Computer Science degree at AASTMT | Junior (Semester 5)**  
 🌱 &nbsp;I'm currently learning **Mastering full-stack web architectures (React/Next.js/Node.js)**  
@@ -85,21 +76,17 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
-<details>
+
 <summary><b>🎯 Quick icon view (click to expand)</b></summary>
-<br/>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,c,html,css,react,nextjs,nodejs,express,tailwind,mysql,mongodb,git,github,vercel,linux,postman,figma,vscode&perline=11" alt="Skill icons" />
 </p>
-</details>
 
 <p align="center">
   <img src="./tech-orbit.svg" width="600" alt="Tech orbit" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3" width="100%" alt="divider" />
-</p>
 
 ### 💡 What I'm Focused On
 
@@ -120,9 +107,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3" width="100%" alt="divider" />
-</p>
 
 ### 🧭 How I Work
 
@@ -132,9 +116,6 @@
 - 🧪 **Build, break, fix, learn**: every bug is a lesson
 - 📚 **Read the docs**, then read them again
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3" width="100%" alt="divider" />
-</p>
 
 ### 📊 GitHub Stats
 
@@ -148,9 +129,6 @@
 </p>
 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3" width="100%" alt="divider" />
-</p>
 
 ### 🎯 Currently Working Towards
 
@@ -173,9 +151,6 @@
 </p>
 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3" width="100%" alt="divider" />
-</p>
 
 ### 🤝 Let's Collaborate
 
