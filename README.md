@@ -13,9 +13,6 @@
 </p>
 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3" width="100%" alt="divider" />
-</p>
 
 ### 🚀 About Me
 
@@ -32,9 +29,6 @@
   <img src="./code-editor.svg" width="640" alt="Code editor" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3" width="100%" alt="divider" />
-</p>
 
 ### 🛠️ Tech Stack
 
