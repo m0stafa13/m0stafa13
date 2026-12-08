@@ -14,10 +14,7 @@
 </p>
  
 <p align="center">
-  🔴 🟡 🟢 
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=800&color=2EA043&multiline=true&repeat=true&width=640&height=190&lines=%24%20whoami;%3E%20m0stafa%20-%20CS%20student%20%26%20full-stack%20web%20developer;%24%20cat%20stack.txt;%3E%20React%20%7C%20Next.js%20%7C%20Node.js%20%7C%20TypeScript%20%7C%20MongoDB;%24%20npm%20run%20dev;%3E%20ready%20-%20building%20something%20awesome..." alt="Terminal" />
+  <img src="./terminal.svg" width="640" alt="Animated terminal" />
 </p>
  
 
