@@ -10,12 +10,12 @@
 
 <p align="center">
   <img src="./terminal.svg" width="640" alt="Animated terminal" />
+
+  
 </p>
-
-
+<br><br>
 
 ### 🚀 About Me
-
 
 🔭 &nbsp;I'm currently working on **Pursuing my Computer Science degree at AASTMT | Junior (Semester 5)**  
 🌱 &nbsp;I'm currently learning **Mastering full-stack web architectures (React/Next.js/Node.js)**  
@@ -25,9 +25,34 @@
 ⚡ &nbsp;Fun fact: **I turn coffee into clean, responsive interfaces**  ☕
 
 
-<p align="center">
-  <img src="./code-editor.svg" width="640" alt="Code editor" />
-</p>
+
+```js
+const m0stafa = {
+  role: "Full-Stack Web Developer",
+  education: "B.Sc. Computer Science @ AASTMT",
+
+  focus: [
+    "React",
+    "Next.js",
+    "Node.js",
+  ],
+
+  values: [
+    "Clean code",
+    "Responsive UI",
+    "Continuous learning",
+  ],
+
+  openTo: [
+    "Open-source",
+    "Internships",
+    "Collaboration",
+  ],
+};
+```
+ 
+
+
 
 
 ### 🛠️ Tech Stack
